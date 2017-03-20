@@ -3,11 +3,11 @@ This is the first example case for the markup language.  It represents a fairly 
 ### Varian format
 Within this directory are 6 files.  
 * text - This is a required file with an arbitrary line(s) of text.  Equivalent to a "notes" section.  This can be embedded in XML.
-* README - This is a more verbose textual description; however, this is a custom addition by Gryk.  Since it lacks univerality, it will be neglected for now.
+* README - This is a more verbose textual description; however, this is a custom addition by MG.  Since it lacks universality, it will be neglected for now.
 * gNhsqc.c - This is a C program which implements the experiment on the spectrometer.  Should be stored as is.
 * log - This is typically a two-line status that experiment was successful.  However, if anything went wrong, it is listed here.  The primary importance of this file is it provides a timestamp for data collection.
-* fid - This is a binary file containing the experimental data.  It is a complicated format with multiple headers and footers surround data blocks. More information can be found at: [connjur.org](http://connjur.uchc.edu/docs/st/assumptions/).  This is mostly beyond the scope of LIS 562.
-* procpar - This is a giant text file with the majority of metadata contained within. It is in a peculiar format as the metadata schema is defined along with the metadata itself.  Only a subset of this metadata is important from the viewpoint of NMRSWML.
+* fid - This is a binary file containing the experimental data.  It is a complicated format with multiple headers and footers surround data blocks. More information can be found at: [connjur.org](http://connjur.uchc.edu/docs/st/assumptions/).
+* procpar - This is a giant text file with the majority of metadata contained within. It is in a peculiar format as the metadata schema is defined along with the metadata itself.  Only a subset of this metadata is important from the viewpoint of CONNJUR_ML.
 
 ### Step 1: Migration to NMRPipe
 The first step in transformation was to migrate the file from Varian format to NMRPipe format.  That was done using the "22k_nhsqc_030302.conv" script.  This migration tool is part of the NMRPipe suite.  The parameterization of the tool contains much of the metadata of the migration.  A break from PREMIS, this step does both a migration (change in file format) as well as a decryption of the Rance-Kay encoding of the NMR data.
