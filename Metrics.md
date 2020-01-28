@@ -7,7 +7,7 @@ Some measurements are global to the entire dataset (e.g. signal intensity or noi
 
 The two primary global metrics are signal intensity and noise level. As stated above, these measurements are made regardless of the processing state of the data. In order to efficiently estimate these two properties, all of the data in the dataset are sorted, and then the noise level is estimated as the inflection point in the sorted graph.  For example, the left figure shows a simple 1D NMR spectrum with peaks interspersed among noise. The right figure shows the sorted values (largest to smallest) with the approximate inflection point circled in red.  Once the noise level is estimated, than the average signal level above the noise can be estimated (orange circle).  The maximum signal level (green circle) is also recorded in the provenance record.
 
-<img align="left" src="https://github.com/CONNJUR/CONNJUR_ML/blob/master/images/nmrspectrum_01.png" width = "320" > 
+<img align="left" src="https://github.com/CONNJUR/CONNJUR_ML/blob/master/images/nmrspectrum_01.png" width = "320" hspace="10"> 
 <img align="right" src="https://github.com/CONNJUR/CONNJUR_ML/blob/master/images/sortedvalues.png" width = "320" >
 
 As mentioned before, these metrics can be used regardless of the state of the data, albeit time, frequency or a mixture.  Shown below is an example using time-only (FID) data.  If normalized properly, the signal and noise intensity should not be affected through the Fourier Transform, something which can be verified by exploring the PREMIS record.
