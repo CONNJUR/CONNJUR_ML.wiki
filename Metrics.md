@@ -12,5 +12,5 @@ The two primary global metrics are signal intensity and noise level. As stated a
 
 As mentioned before, these metrics can be used regardless of the state of the data, albeit time, frequency or a mixture.  Shown below is an example using time-only (FID) data.  If normalized properly, the signal and noise intensity should not be affected through the Fourier Transform, something which can be verified by exploring the PREMIS record.
 
-<img align="left" src="https://github.com/CONNJUR/CONNJUR_ML/blob/master/images/fid.png" width = "360" hspace="55"> 
-<img align="right" src="https://github.com/CONNJUR/CONNJUR_ML/blob/master/images/fid_sort.png" width = "360" hspace="55"> 
+<img align="left" src="https://github.com/CONNJUR/CONNJUR_ML/blob/master/images/fid.png" width = "320" hspace="10"> 
+<img align="right" src="https://github.com/CONNJUR/CONNJUR_ML/blob/master/images/fid_sort.png" width = "320"> 
